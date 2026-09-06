@@ -28,6 +28,24 @@ Os sistemas abaixo ligam essas duas pontas, cada um no vocabulário do seu ofíc
 
 ## Os sistemas
 
+### <img src="capturas/dietspace-icon.png" width="22" align="top" /> DietSpace — para consultório de nutrição
+
+Da anamnese ao plano na mão da paciente: avaliação completa, plano alimentar com alimentos brasileiros, agenda que lembra pelo profissional e documentos com a marca do consultório. Feito para o atendimento presencial.
+
+<table>
+<tr>
+<td width="68%"><img src="capturas/dietspace-desktop.jpg" alt="Página do DietSpace no computador" /></td>
+<td width="32%"><img src="capturas/dietspace-mobile.jpg" alt="Página do DietSpace no celular" /></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><sub>A página do DietSpace — o consultório inteiro numa tela só</sub></td>
+</tr>
+</table>
+
+**Em uso.**
+
+---
+
 ### PerformX — para personal trainer
 
 Você monta a ficha. O aluno abre o app e executa com o cronômetro de descanso rodando. Cada série registrada volta como histórico, progressão de carga e alerta de quem parou de aparecer.
@@ -58,13 +76,15 @@ Você monta a ficha. O aluno abre o app e executa com o cronômetro de descanso 
 
 > Funciona sem sinal. O que foi registrado no subsolo da academia entra numa fila local e sobe quando a rede volta.
 
-### DietSpace — para consultório de nutrição
+**Em desenvolvimento.**
 
-Pacientes, anamnese, avaliação, plano alimentar, agenda e app do paciente. Em uso.
+---
 
 ### MecanicaOS — para oficina mecânica
 
-Do check-in do veículo à próxima revisão. Em desenvolvimento.
+Gestão do fluxo da oficina, do check-in do veículo à lembrança da próxima revisão.
+
+**Em desenvolvimento.**
 
 ---
 
@@ -102,6 +122,7 @@ Todo token de cor carrega a razão medida ao lado da definição. Cor que reprov
 
 [conceptpaz@gmail.com](mailto:conceptpaz@gmail.com) · [pazconcept.com.br](https://www.pazconcept.com.br)
 
-<sub>As capturas são telas reais do produto, com dados de demonstração.</sub>
+<sub>As imagens do PerformX são telas reais do sistema, com dados de demonstração.<br/>
+As do DietSpace são a página do produto.</sub>
 
 </div>

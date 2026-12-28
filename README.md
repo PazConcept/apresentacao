@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Danpazexe/PazConcept-web/main/public/logo-pc.png" alt="PazConcept" width="120" />
+<img src="capturas/logo.png" alt="PazConcept" width="120" />
 
 # PazConcept
 
